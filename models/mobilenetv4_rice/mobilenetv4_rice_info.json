@@ -1,0 +1,50 @@
+{
+  "model_name": "mobilenetv4_rice",
+  "num_classes": 5,
+  "varieties": {
+    "brri dhan 101": {
+      "id": 0,
+      "count": 1015,
+      "train": 710,
+      "val": 203,
+      "test": 102
+    },
+    "brri dhan 102": {
+      "id": 1,
+      "count": 1061,
+      "train": 741,
+      "val": 213,
+      "test": 107
+    },
+    "brri dhan 104": {
+      "id": 2,
+      "count": 1050,
+      "train": 734,
+      "val": 211,
+      "test": 105
+    },
+    "brri dhan 107": {
+      "id": 3,
+      "count": 1089,
+      "train": 762,
+      "val": 218,
+      "test": 109
+    },
+    "brri dhan 99": {
+      "id": 4,
+      "count": 1098,
+      "train": 768,
+      "val": 220,
+      "test": 110
+    }
+  },
+  "epochs_trained": 10,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "width_multiplier": 1.0,
+  "test_accuracy": 0.6378986835479736,
+  "test_top5_accuracy": 1.0,
+  "test_loss": 1.2123841047286987,
+  "best_val_accuracy": 0.6892018914222717,
+  "timestamp": "2026-10-30T04:52:25.869223"
+}

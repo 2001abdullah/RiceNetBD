@@ -1,0 +1,21 @@
+# Local Python environments and bytecode
+.venv/
+.venv_*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local datasets and generated preprocessing outputs
+dataset/
+data/
+
+# Training logs and local editor settings
+models/**/logs/
+preprocess.log
+.vscode/
+.claude/settings.local.json
+
+# Common local secrets
+.env
+.env.*
+!.env.example
